@@ -1,0 +1,17 @@
+{
+ "date": "2026-12-05",
+ "facts": {
+  "maint_today": "265",
+  "maint_feeders": "226",
+  "maint_hours": "1,461",
+  "maint_week": "1,264",
+  "shutdowns_today": "207",
+  "ke_feeders": "611",
+  "ke_hours_min": "6",
+  "ke_hours_max": "12",
+  "ke_effective": "2026-10-23"
+ },
+ "text": "IESCO in Islamabad and Rawalpindi has scheduled maintenance windows for 226 feeders, totaling 1,461 feeder-hours, along with 207 scheduled shutdowns today. K-Electric in Karachi lists 611 feeders with 6 to 12 hours of load shedding a day, a schedule in effect since 2026-10-23. Pin your feeder to see its own hours.",
+ "narrated_by": "groq/qwen/qwen3.8-27b",
+ "tokens": 766
+}
